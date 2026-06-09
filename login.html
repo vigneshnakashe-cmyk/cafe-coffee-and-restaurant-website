@@ -1,0 +1,168 @@
+<!DOCTYPE html>
+<html>
+<head>
+<meta charset="UTF-8">
+<title>Login</title>
+<link rel="stylesheet" href="style.css">
+
+<style>
+
+body{
+    margin:0;
+    height:100vh;
+    background:#f5e8c7;
+    overflow:hidden;
+}
+
+/* Walking Man */
+
+.man{
+    position:absolute;
+    bottom:100px;
+    left:-200px;
+    font-size:120px;
+    animation:walk 4s linear forwards;
+}
+
+@keyframes walk{
+    from{left:-200px;}
+    to{left:35%;}
+}
+
+/* Bag */
+
+.bag{
+    position:absolute;
+    left:50%;
+    bottom:80px;
+    transform:translateX(-50%);
+    font-size:100px;
+    opacity:0;
+}
+
+.bag.throw{
+    animation:bagThrow 1.5s forwards;
+}
+
+@keyframes bagThrow{
+
+0%{
+opacity:1;
+left:35%;
+bottom:100px;
+}
+
+50%{
+bottom:250px;
+}
+
+100%{
+left:50%;
+bottom:80px;
+opacity:1;
+}
+
+}
+
+.form-box{
+
+position:absolute;
+left:50%;
+top:50%;
+
+transform:translate(-50%,-50%) scale(0);
+
+background:white;
+padding:25px;
+width:350px;
+
+border-radius:15px;
+
+opacity:0;
+}
+
+.form-box.show{
+animation:openForm 1s forwards;
+}
+
+@keyframes openForm{
+
+from{
+opacity:0;
+transform:translate(-50%,-50%) scale(0);
+}
+
+to{
+opacity:1;
+transform:translate(-50%,-50%) scale(1);
+}
+
+}
+
+input{
+width:100%;
+padding:12px;
+margin:10px 0;
+}
+
+button{
+width:100%;
+padding:12px;
+background:#6f4e37;
+color:white;
+}
+
+</style>
+
+</head>
+
+<body>
+
+<div class="man" id="man">🚶‍♂️</div>
+
+<div class="bag" id="bag">🎒</div>
+
+<div class="form-box" id="loginForm">
+
+<h2>Sign In</h2>
+
+<input type="text" id="name" placeholder="Your Name">
+<input type="email" id="email" placeholder="Email">
+<input type="password" id="password" placeholder="Password">
+
+<button onclick="loginUser()">
+Login
+</button>
+
+</div>
+
+<script>
+
+setTimeout(()=>{
+document.getElementById("bag").classList.add("throw");
+},4000);
+
+setTimeout(()=>{
+document.getElementById("loginForm").classList.add("show");
+},6000);
+
+function loginUser(){
+
+let email=document.getElementById("email").value;
+
+if(email===""){
+alert("Enter Email");
+return;
+}
+
+localStorage.setItem("loggedIn","true");
+localStorage.setItem("userEmail",email);
+
+window.location.href="index.html";
+
+}
+
+</script>
+
+</body>
+</html>

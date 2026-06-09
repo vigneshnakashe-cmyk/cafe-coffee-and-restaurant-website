@@ -1,0 +1,1693 @@
+<!DOCTYPE html>
+<html>
+<head>
+       <meta charset="UTF-8">
+       <meta name="viewport" content="width=device-width, initial-scale=1.0">
+       <title>Velvet Cafe 's Coffee and restaurant</title>
+       <!--Linking Font Awesome for icons-->
+       <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.6.0/css/all.min.css">
+       <link rel="stylesheet" href="style.css">
+       <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.6.0/css/all.min.css">
+       <script src="https://cdn.jsdelivr.net/npm/@emailjs/browser@4/dist/email.min.js"></script>
+       <link rel="stylesheet" href="https://maxcdn.bootstrapcdn.com/bootstrap/3.4.1/css/bootstrap.min.css">
+       <script src="https://ajax.googleapis.com/ajax/libs/jquery/3.7.1/jquery.min.js"></script>
+       <script src="https://maxcdn.bootstrapcdn.com/bootstrap/3.4.1/js/bootstrap.min.js"></script>
+       <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css">
+       <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css">
+</head>
+<body>
+
+    <button onclick="document.getElementById('clickSound').play()">
+    Test Sound
+</button>
+
+<button id="testBtn">Test Sound</button>
+
+<audio id="clickSound">
+    <source src="click.mp3" type="audio/mpeg">
+</audio>
+
+<script>
+const sound = document.getElementById("clickSound");
+
+document.getElementById("testBtn").addEventListener("click", () => {
+    sound.currentTime = 0;
+    sound.play();
+});
+</script>
+       <!--Header / Navbar-->
+       <header>
+              <nav class="navbar section-content">
+                     <a href="#" class="nav-logo">
+                            <h2 class="logo-text">☕ Velvet Cafe</h2>
+                     </a>
+                     <ul class="navbar-nav fs-4">
+                     <ul class="nav-menu navbar-nav">       
+    <button id="menu-close-button" class="fas fa-times"></button>
+
+    <li class="nav-item">
+        <a href="#" class="nav-link">Home</a>
+    </li>
+
+    <li class="nav-item">
+        <a href="#about" class="nav-link">About</a>
+    </li>
+
+    <li class="nav-item">
+        <a href="#menu" class="nav-link">Menu</a>
+    </li>
+
+    <li class="nav-item">
+        <a href="#testimonials" class="nav-link">Testimonials</a>
+    </li>
+
+    <li class="nav-item">
+        <a href="#gallery" class="nav-link">Gallery</a>
+    </li>
+
+    <li class="nav-item">
+        <a href="#contact" class="nav-link">Contact</a>
+    </li>
+</ul>
+</ul>
+                     <button id="menu-open-button" class="fas fa-bars"></button>
+                     <div class="desktop-action">
+
+    <a href="login.html" class="btn" id="signinBtn">
+        Sign In
+        <i class="fa-solid fa-arrow-right-from-bracket"></i>
+    </a>
+
+    <div id="userProfile" style="display:none;">
+        <i class="fa-solid fa-circle-user" style="font-size:35px;color:white;"></i>
+
+        <button id="logoutBtn" class="btn">
+            Logout
+        </button>
+    </div>
+
+</div>
+                            <!-- Shopping Bag Icon -->
+<div class="cart-icon">
+    <i class="fa-solid fa-bag-shopping"></i>
+    <span class="cart-count">0</span>
+</div>
+
+<!-- Cart Tab -->
+<div class="cart-tab">
+
+    <h4>Your Cart</h4>
+
+    <div class="cart-list"></div>
+
+    <div class="total-container">
+        <h4>Total:</h4>
+        <h4 class="cart-total">$0.00</h4>
+    </div>
+    
+    <div class="btn-container">
+        <button class="btn checkout-btn">Check out</button>
+        <a href="#" class="btn close-btn">Close</a>
+    </div>
+
+</div>
+                     </div>
+              </nav>
+       </header>
+
+       <main>
+              <!--Hero section-->
+              <section class="hero-section">
+                     <div class="section-content">
+                            <div class="hero-details">
+                                   <h1 class="title" style="font-size:40px;">Best Coffee</h1>
+                                   <h3 class="subtitle">Make your day great with our special coffee!</h3>
+                                   <p class="description desc">Welcome to our coffee paradise,
+                                    where every been tells a story and every cup sparks joy.
+                                   </p>
+                                   <div class="buttons">
+                                          <a href="#" class="button order-now">Order Now</a>
+                                          <a href="#contact" class="button contact-us">Contact-us</a>
+                                   </div>
+                            </div>
+                            <div class="hero-image-wrapper">
+                                <img src="coffee-hero-section.png" alt="Hero" class="hero-image circle">   
+                            </div>
+                     </div>
+              </section>
+              
+              <!--About section-->
+       <section class="about-section" id="about">
+       <div class="section-content" style="font-size:80px; line-height:1.8;">
+              <div class="about-us">
+              <div class="about-image-wrapper">
+                     <img src="about-image.jpg" alt="About" class="about-image">
+              </div>
+              </div>
+              <div class="about-details">
+                     <h2 class="section-title">About Us</h2>
+                     <p class="text">At Coffee House in Berndorf, Germany,we pride
+                            ourselves on being a go-to destination for coffee lovers and
+                            conversation seekers alike.we're dedicated to providing an
+                            exceptional coffee experience in a cozy and inviting atmosphere,
+                            where guests can relax, unwind, and enjoy their time in comfort.              
+                     </p>
+
+                     <div class="social-link-list">
+    
+    <a href="https://www.facebook.com/" class="social-link" target="_blank">
+        <i class="fa-brands fa-facebook"></i>
+    </a>
+
+    <a href="https://www.instagram.com/" class="social-link" target="_blank">
+        <i class="fa-brands fa-instagram"></i>
+    </a>
+
+    <a href="https://twitter.com/" class="social-link" target="_blank">
+        <i class="fa-brands fa-x-twitter"></i>
+    </a>
+
+    <a href="https://www.google.com/" class="social-link" target="_blank">
+        <i class="fa-brands fa-google"></i>
+    </a>
+
+    <a href="https://www.google.com/chrome/" class="social-link" target="_blank">
+        <i class="fa-brands fa-chrome"></i>
+    </a>
+
+    <a href="https://wa.me/919999999999" class="social-link" target="_blank">
+        <i class="fa-brands fa-whatsapp"></i>
+    </a>
+
+    <a href="https://www.youtube.com/" class="social-link" target="_blank">
+        <i class="fa-brands fa-youtube"></i>
+    </a>
+
+</div>
+              </div>
+       </div>
+       </section>
+
+              <!--menu section -->
+              <section class="menu-section" id="menu">
+                     <h2 class="section-title">Our drinking Menu</h2>
+                     <div class="section-content">
+                            <ul class="menu-list">
+        <li class="menu-item">
+    <div class="img-box">
+    <img src="hot-beverages.png" 
+        width="500"
+        class="menu-image circle"
+        alt="Hot Beverages">
+    <span class="veg-dot veg"></span>
+    </div>
+
+    <div class="menu-content">
+
+        <h3 class="name">
+            Hot-Beverages - ₹90
+        </h3>
+
+        <p class="text">
+            Wide range of steaming hot coffee.
+        </p>
+
+        <div class="cart-controls">
+    <button class="qty-btn minus">-</button>
+
+    <span class="qty">1</span>
+
+    <button class="qty-btn plus">+</button>
+
+    <button class="add-cart"
+        data-name="Hot-Beverages"
+        data-price="90"
+        data-image="hot-beverages.png">
+        Add To Cart
+    </button>
+</div>
+
+    </div>
+
+</li>
+        <li class="menu-item">
+    <div class="img-box">
+    <img src="cappuccino.jpeg" 
+    alt="Cappuccino"
+    class="menu-image circle"
+    width="500">
+    <span class="veg-dot veg"></span>
+    </div>
+
+    <div class="menu-content">
+        <h3 class="name">Cappuccino - ₹180</h3>
+
+        <p class="text">
+            A rich and creamy coffee topped with smooth milk foam for a perfect café experience.
+        </p>
+
+        
+
+        <div class="cart-controls">
+
+            <button class="qty-btn minus">-</button>
+
+            <span class="qty">1</span>
+
+            <button class="qty-btn plus">+</button>
+
+            <button class="add-cart"
+                data-name="Cappuccino"
+                data-price="180"
+                data-image="cappuccino.jpeg">
+                Add To Cart
+            </button>
+
+        </div>
+    </div>
+</li>
+
+<li class="menu-item">
+    <div class="img-box">
+    <img src="cold ice cube coffee.jpeg"
+         alt="Cold ice cube coffee"
+         class="menu-image circle"
+         width="500">
+    <span class="veg-dot veg"></span>
+    </div>
+
+    <div class="menu-content">
+        <h3 class="name">Cold ice cube coffee - ₹199</h3>
+
+        <p class="text">
+            Chilled coffee served with ice cubes for a refreshing and energizing drink.
+        </p>
+
+        <div class="cart-controls">
+            <button class="qty-btn minus">-</button>
+
+            <span class="qty">1</span>
+
+            <button class="qty-btn plus">+</button>
+
+            <button class="add-cart"
+                data-name="Cold ice cube coffee"
+                data-price="199"
+                data-image="cold ice cube coffee.jpeg">
+                Add To Cart
+            </button>
+        </div>
+    </div>
+</li>
+       <li class="menu-item">
+    <div class="img-box">
+    <img src="cold-beverages.png"
+         alt="Cold-bevarages"
+         class="menu-image circle"
+         width="500">
+    <span class="veg-dot veg"></span>
+    </div>
+
+    <div class="menu-content">
+        <h3 class="name">Cold-bevarages-₹120</h3>
+
+        <p class="text">
+            Creamy and frothy cold coffee to make you cool.
+        </p>
+
+        <div class="cart-controls">
+            <button class="qty-btn minus">-</button>
+
+            <span class="qty">1</span>
+
+            <button class="qty-btn plus">+</button>
+
+            <button class="add-cart"
+                data-name="Cold beverages"
+                data-price="199"
+                data-image="cold-beverages.png">
+                Add To Cart
+            </button>
+        </div>
+    </div>
+</li>
+       <li class="menu-item">
+    <div class="img-box">
+    <img src="desserts.png"
+         alt="Cold-bevarages"
+         class="menu-image circle"
+         width="500">
+    <span class="veg-dot veg"></span>
+    </div>
+
+    <div class="menu-content">
+        <h3 class="name">desserts coffee -₹150</h3>
+
+        <p class="text">
+            Satiate your and take you on a culinary treat.
+        </p>
+
+        <div class="cart-controls">
+            <button class="qty-btn minus">-</button>
+
+            <span class="qty">1</span>
+
+            <button class="qty-btn plus">+</button>
+
+            <button class="add-cart"
+                data-name="desserts coffee"
+                data-price="150"
+                data-image="desserts.png">
+                Add To Cart
+            </button>
+        </div>
+    </div>
+</li>
+       <li class="menu-item">
+    <div class="img-box">
+    <img src="drinks.jpeg"
+         alt="drinks"
+         class="menu-image circle"
+         width="500">
+    <span class="veg-dot veg"></span>
+    </div>
+
+    <div class="menu-content">
+        <h3 class="name">drinks -₹80</h3>
+
+        <p class="text">
+            Refreshing beverages crafted to satisfy every taste and mood.
+        </p>
+
+        <div class="cart-controls">
+            <button class="qty-btn minus">-</button>
+
+            <span class="qty">1</span>
+
+            <button class="qty-btn plus">+</button>
+
+            <button class="add-cart"
+                data-name="drinks"
+                data-price="80"
+                data-image="drinks.jpeg">
+                Add To Cart
+            </button>
+        </div>
+    </div>
+</li>
+       <li class="menu-item">
+    <div class="img-box">
+    <img src="Flavored.jpeg"
+         alt="flavoured coffee"
+         class="menu-image circle"
+         width="500">
+    <span class="veg-dot veg"></span>
+    </div>
+
+    <div class="menu-content">
+        <h3 class="name">Flavored coffee -₹320</h3>
+
+        <p class="text">
+            Aromatic coffees blended with exciting flavors for a unique taste experience.
+        </p>
+
+        <div class="cart-controls">
+            <button class="qty-btn minus">-</button>
+
+            <span class="qty">1</span>
+
+            <button class="qty-btn plus">+</button>
+
+            <button class="add-cart"
+                data-name="flavoured coffee"
+                data-price="320"
+                data-image="Flavored.jpeg">
+                Add To Cart
+            </button>
+        </div>
+    </div>
+</li>                            
+        <li class="menu-item">
+    <div class="img-box">
+    <img src="ice cream coffee.jpeg"
+         alt="ice cream coffee"
+         class="menu-image circle"
+         width="500">
+    <span class="veg-dot veg"></span>
+    </div>
+
+    <div class="menu-content">
+        <h3 class="name">ice cream coffee -₹220</h3>
+
+        <p class="text">
+            A delightful mix of creamy ice cream and bold coffee flavors.
+        </p>
+
+        <div class="cart-controls">
+            <button class="qty-btn minus">-</button>
+
+            <span class="qty">1</span>
+
+            <button class="qty-btn plus">+</button>
+
+            <button class="add-cart"
+                data-name="ice cream coffee"
+                data-price="220"
+                data-image="ice cream coffee.jpeg">
+                Add To Cart
+            </button>
+        </div>
+    </div>
+</li>
+           <li class="menu-item">
+    <div class="img-box">
+    <img src="international coffee.jpg"
+         alt="international coffee"
+         class="menu-image circle"
+         width="500">
+    <span class="veg-dot veg"></span>
+    </div>
+
+    <div class="menu-content">
+        <h3 class="name">international coffee -₹150</h3>
+
+        <p class="text">
+           Explore famous coffee styles and tastes from around the world. 
+        </p>
+
+        <div class="cart-controls">
+            <button class="qty-btn minus">-</button>
+
+            <span class="qty">1</span>
+
+            <button class="qty-btn plus">+</button>
+
+            <button class="add-cart"
+                data-name="international coffee"
+                data-price="150"
+                data-image="international coffee.jpg">
+                Add To Cart
+            </button>
+        </div>
+    </div>
+</li>
+        <li class="menu-item">
+    <div class="img-box">
+    <img src="milk based coffee.jpeg"
+         alt="milk based coffee"
+         class="menu-image circle"
+         width="500">
+    <span class="veg-dot veg"></span>
+    </div>
+
+    <div class="menu-content">
+        <h3 class="name">milk based coffee -₹80</h3>
+
+        <p class="text">
+           Smooth and creamy coffee beverages made with rich milk blends. 
+        </p>
+
+        <div class="cart-controls">
+            <button class="qty-btn minus">-</button>
+
+            <span class="qty">1</span>
+
+            <button class="qty-btn plus">+</button>
+
+            <button class="add-cart"
+                data-name="milk based coffee"
+                data-price="80"
+                data-image="milk based coffee.jpeg">
+                Add To Cart
+            </button>
+        </div>
+    </div>
+</li>
+         <li class="menu-item">
+    <div class="img-box">
+    <img src="refreshment.png"
+         alt="refreshment"
+         class="menu-image circle"
+         width="500">
+    <span class="veg-dot veg"></span>
+    </div>
+
+    <div class="menu-content">
+        <h3 class="name">refreshment -₹100</h3>
+
+        <p class="text">
+           Fruit and icy refreshing drink feel refresh 
+        </p>
+
+        <div class="cart-controls">
+            <button class="qty-btn minus">-</button>
+
+            <span class="qty">1</span>
+
+            <button class="qty-btn plus">+</button>
+
+            <button class="add-cart"
+                data-name="refreshment"
+                data-price="100"
+                data-image="refreshment.png">
+                Add To Cart
+            </button>
+        </div>
+    </div>
+</li>
+             <li class="menu-item">
+    <div class="img-box">
+    <img src="tea .jpeg"
+         alt="tea"
+         class="menu-image circle"
+         width="500">
+    <span class="veg-dot veg"></span>
+    </div>
+
+    <div class="menu-content">
+        <h3 class="name">tea -₹60</h3>
+
+        <p class="text">
+           Freshly brewed teas offering comfort, relaxation, and refreshing flavors. 
+        </p>
+
+        <div class="cart-controls">
+            <button class="qty-btn minus">-</button>
+
+            <span class="qty">1</span>
+
+            <button class="qty-btn plus">+</button>
+
+            <button class="add-cart"
+                data-name="tea"
+                data-price="60"
+                data-image="tea .jpeg">
+                Add To Cart
+            </button>
+        </div>
+    </div>
+</li>                
+                                   <h2 class="section-title">Our Eating Menu</h2>
+        <li class="menu-item">
+    <div class="img-box">
+    <img src="Aloo Paratha.jpg"
+         alt="aloo paratha"
+         class="menu-image circle"
+         width="500">
+    <span class="veg-dot veg"></span>  
+    </div>
+    <div class="menu-content">
+        <h3 class="name">Aloo Paratha -₹150</h3>
+
+        <p class="text">
+           Soft and crispy Indian flatbread stuffed with spiced potato filling, served hot and flavorful.
+        </p>
+
+        <div class="cart-controls">
+            <button class="qty-btn minus">-</button>
+
+            <span class="qty">1</span>
+
+            <button class="qty-btn plus">+</button>
+
+            <button class="add-cart"
+                data-name="aloo paratha"
+                data-price="150"
+                data-image="Aloo Paratha.jpg">
+                Add To Cart
+            </button>
+        </div>
+    </div>
+</li>                            
+        <li class="menu-item">
+    <div class="img-box">
+    <img src="avocado toast with poached eggs.jpg"
+         alt="avocado toast with poached eggs"
+         class="menu-image circle"
+         width="500">
+    <span class="veg-dot nonveg"></span>
+    </div>
+
+    <div class="menu-content">
+        <h3 class="name">avocado toast with poached eggs -₹400</h3>
+
+        <p class="text">
+           Fresh avocado spread on crispy toast topped with perfectly poached eggs for a healthy and delicious meal.
+        </p>
+
+        <div class="cart-controls">
+            <button class="qty-btn minus">-</button>
+
+            <span class="qty">1</span>
+
+            <button class="qty-btn plus">+</button>
+
+            <button class="add-cart"
+                data-name="avocado toast with poached eggs"
+                data-price="400"
+                data-image="avocado toast with poached eggs.jpg">
+                Add To Cart
+            </button>
+        </div>
+    </div>
+</li>  
+         <li class="menu-item">
+    <div class="img-box">
+    <img src="burger-frenchfries.png"
+         alt="burger-frenchfries"
+         class="menu-image circle"
+         width="500">
+    <span class="veg-dot nonveg"></span>
+    </div>
+
+    <div class="menu-content">
+        <h3 class="name">burger-frenchfries -₹300</h3>
+
+        <p class="text">
+           Quick bites to satisfy your small size hunger.
+        </p>
+        
+        <div class="cart-controls">
+            <button class="qty-btn minus">-</button>
+
+            <span class="qty">1</span>
+
+            <button class="qty-btn plus">+</button>
+
+            <button class="add-cart"
+                data-name="burger-frenchfries"
+                data-price="300"
+                data-image="burger-frenchfries.png">
+                Add To Cart
+            </button>
+        </div>
+    </div>
+</li>  
+        <li class="menu-item">
+    <div class="img-box">
+    <img src="chappati rolls.jpg"
+         alt="chappati rolls"
+         class="menu-image circle"
+         width="500">
+    <span class="veg-dot veg"></span>
+    </div>
+
+    <div class="menu-content">
+        <h3 class="name">chappati rolls -₹100</h3>
+
+        <p class="text">
+          Soft chapatis filled with flavorful ingredients for a tasty and satisfying meal. 
+        </p>
+
+        <div class="cart-controls">
+            <button class="qty-btn minus">-</button>
+
+            <span class="qty">1</span>
+
+            <button class="qty-btn plus">+</button>
+
+            <button class="add-cart"
+                data-name="chappati rolls"
+                data-price="100"
+                data-image="chappati rolls.jpg">
+                Add To Cart
+            </button>
+        </div>
+    </div>
+</li>
+         <li class="menu-item">
+    <div class="img-box">
+    <img src="chicken biryani.jpg"
+         alt="chicken biryani"
+         class="menu-image circle"
+         width="500">
+    <span class="veg-dot nonveg"></span>
+    </div>
+
+    <div class="menu-content">
+        <h3 class="name">chicken biryani -₹350</h3>
+
+        <p class="text">
+           Aromatic basmati rice cooked with spicy and tender chicken for a royal taste.
+        </p>
+
+        <div class="cart-controls">
+            <button class="qty-btn minus">-</button>
+
+            <span class="qty">1</span>
+
+            <button class="qty-btn plus">+</button>
+
+            <button class="add-cart"
+                data-name="chicken biryani"
+                data-price="350"
+                data-image="chicken biryani.jpg">
+                Add To Cart
+            </button>
+        </div>
+    </div>
+</li> 
+          <li class="menu-item">
+    <div class="img-box">
+    <img src="chicken curry.jpg"
+         alt="chicken curry"
+         class="menu-image circle"
+         width="500">
+    <span class="veg-dot nonveg"></span>
+    </div>
+
+    <div class="menu-content">
+        <h3 class="name">chicken curry -₹300</h3>
+
+        <p class="text">
+           Rich and flavorful chicken cooked in a delicious blend of traditional spices.
+        </p>
+
+        <div class="cart-controls">
+            <button class="qty-btn minus">-</button>
+
+            <span class="qty">1</span>
+
+            <button class="qty-btn plus">+</button>
+
+            <button class="add-cart"
+                data-name="chicken curry"
+                data-price="300"
+                data-image="chicken curry.jpg">
+                Add To Cart
+            </button>
+        </div>
+    </div>
+</li>  
+         <li class="menu-item">
+    <div class="img-box">
+    <img src="Grilled chicken wings.jpg"
+         alt="grilled chicken wings"
+         class="menu-image circle"
+         width="500">
+    <span class="veg-dot nonveg"></span> 
+    </div>
+    
+    <div class="menu-content">
+        <h3 class="name">grilled chicken wings -₹350</h3>
+
+        <p class="text">
+           Juicy chicken wings grilled to perfection with smoky and spicy flavors.
+        </p>
+
+        <div class="cart-controls">
+            <button class="qty-btn minus">-</button>
+
+            <span class="qty">1</span>
+
+            <button class="qty-btn plus">+</button>
+
+            <button class="add-cart"
+                data-name="grilled chicken wings"
+                data-price="350"
+                data-image="Grilled chicken wings.jpg">
+                Add To Cart
+            </button>
+        </div>
+    </div>
+</li>  
+       <li class="menu-item">
+    <div class="img-box">
+    <img src="grilled lemon fish.jpg" 
+    alt="grilled lemon fish" 
+    class="menu-image circle"
+         width="500">
+    <span class="veg-dot nonveg"></span> 
+    </div>
+    <div class="menu-content">
+        <h3 class="name">Grilled Chicken Wings - ₹350</h3>
+        <p class="text">
+            Juicy chicken wings grilled to perfection with smoky and spicy flavors.
+        </p>
+
+        <div class="cart-controls">
+            <button class="qty-btn minus">-</button>
+
+            <span class="qty">1</span>
+
+            <button class="qty-btn plus">+</button>
+
+            <button class="add-cart"
+                data-name="grilled lemon fish"
+                data-price="500"
+                data-image="grilled lemon fish.jpg">
+                Add To Cart
+            </button>
+        </div>
+    </div>
+</li>
+          <li class="menu-item">
+    <div class="img-box">
+    <img src="indian thali.jpg"
+         alt="indian thali season wise"
+         class="menu-image circle"
+         width="500">
+    <span class="veg-dot veg"></span>
+    </div>
+
+    <div class="menu-content">
+        <h3 class="name">indian thali season wise -₹350</h3>
+
+        <p class="text">
+           A complete platter of authentic Indian dishes offering a variety of flavors in one meal.
+        </p>
+
+        <div class="cart-controls">
+            <button class="qty-btn minus">-</button>
+
+            <span class="qty">1</span>
+
+            <button class="qty-btn plus">+</button>
+
+            <button class="add-cart"
+                data-name="indian thali"
+                data-price="350"
+                data-image="indian thali.jpg">
+                Add To Cart
+            </button>
+        </div>
+    </div>
+</li>  
+         <li class="menu-item">
+    <div class="img-box">
+    <img src="saag chicken.jpg"
+         alt="saag chicken"
+         class="menu-image circle"
+         width="500">
+         <span class="veg-dot nonveg"></span>
+    </div>
+
+    <div class="menu-content">
+        <h3 class="name">saag chicken -₹350</h3>
+
+        <p class="text">
+           Tender chicken cooked with fresh spinach and aromatic spices for a healthy, flavorful dish.
+        </p>
+
+        <div class="cart-controls">
+            <button class="qty-btn minus">-</button>
+
+            <span class="qty">1</span>
+
+            <button class="qty-btn plus">+</button>
+
+            <button class="add-cart"
+                data-name="saag chicken"
+                data-price="350"
+                data-image="saag chicken.jpg">
+                Add To Cart
+            </button>
+        </div>
+    </div>
+</li>
+          <li class="menu-item">
+
+    <div class="img-box">
+    <img src="special-combo.png"
+         alt="special-combos"
+         class="menu-image circle"
+         width="500">
+         <span class="veg-dot nonveg"></span>
+    </div>
+
+    <div class="menu-content">
+        <h3 class="name">special-combo -₹350</h3>
+
+        <p class="text">
+          Your favorite eating and drinking combination. 
+        </p>
+
+        <div class="cart-controls">
+            <button class="qty-btn minus">-</button>
+
+            <span class="qty">1</span>
+
+            <button class="qty-btn plus">+</button>
+
+            <button class="add-cart"
+                data-name="special-combos"
+                data-price="350"
+                data-image="special-combo.png">
+                Add To Cart
+            </button>
+        </div>
+    </div>
+</li>           
+    </ul>
+        </div>
+              </section>
+
+              <!-- Testimonials section -->
+<section id="testimonials" class="testimonials-section">
+    <h2 class="section-title">Testimonials</h2>
+
+    <div id="testimonialCarousel" class="carousel slide" data-ride="carousel" data-interval="3000">
+
+       <ol class="carousel-indicators">
+    <li data-target="#testimonialCarousel" data-slide-to="0" class="active"></li>
+    <li data-target="#testimonialCarousel" data-slide-to="1"></li>
+    <li data-target="#testimonialCarousel" data-slide-to="2"></li>
+    <li data-target="#testimonialCarousel" data-slide-to="3"></li>
+    <li data-target="#testimonialCarousel" data-slide-to="4"></li>
+       </ol>
+
+        <div class="carousel-inner">
+
+            <div class="item active text-center">
+                <img src="user-1.jpg" class="user-image circle">
+                <h3>Sarah Johnson</h3>
+                <p>"Loved the French roast. Perfectly balanced and rich."</p>
+            </div>
+
+            <div class="item text-center">
+                <img src="user-2.jpg" class="user-image circle">
+                <h3>James Wilson</h3>
+                <p>"Great espresso blend! Smooth and bold flavor."</p>
+            </div>
+
+            <div class="item text-center">
+                <img src="user-3.jpg" class="user-image circle">
+                <h3>Michael Brown</h3>
+                <p>"Fantastic mocha flavor. Fresh and aromatic."</p>
+            </div>
+            <div class="item text-center">
+                <img src="user-4.jpg" class="user-image circle">
+                <h3>Emily Harris</h3>
+                <p>""Excellent quality! Fresh beans and quick delivery. Highly recommend!""</p>
+            </div>
+            <div class="item text-center">
+                <img src="user-5.jpg" class="user-image circle">
+                <h3>Anthony Thompson</h3>
+                <p>"Best decaf I've tried Smooth and flavorful. Arrived promptly."</p>
+            </div>
+
+        </div>
+
+        <!-- Left Control -->
+        <a class="left carousel-control" href="#testimonialCarousel" data-slide="prev">
+            <span class="glyphicon glyphicon-chevron-left"></span>
+        </a>
+
+        <!-- Right Control -->
+        <a class="right carousel-control" href="#testimonialCarousel" data-slide="next">
+            <span class="glyphicon glyphicon-chevron-right"></span>
+        </a>
+        </div>
+</section>
+
+              <!--Gallery section-->
+              <section class="gallery-section" id="gallery">
+                     <h2 class="section-title">Gallery</h2>
+                     <div class="section-content">
+                            <ul class="gallery-list">
+    <li class="gallery-item">
+    <a href="https://www.youtube.com/results?search_query=restaurant+food+recipe" target="_blank">
+        <img src="gallery-1.jpg" alt="Breakfast" class="gallery-image">
+    </a>
+</li>
+
+<li class="gallery-item">
+    <a href="https://www.youtube.com/results?search_query=milkshake+recipe" target="_blank">
+        <img src="gallery-2.jpg" alt="Milkshake" class="gallery-image">
+    </a>
+</li>
+
+<li class="gallery-item">
+    <a href="https://www.youtube.com/results?search_query=coffee+breakfast+recipe" target="_blank">
+        <img src="gallery-3.jpg" alt="Coffee Breakfast" class="gallery-image">
+    </a>
+</li>
+
+<li class="gallery-item">
+    <a href="https://www.youtube.com/results?search_query=masala+dosa+recipe" target="_blank">
+        <img src="gallery-4.jpg" alt="Masala Dosa" class="gallery-image">
+    </a>
+</li>
+
+<li class="gallery-item">
+    <a href="https://www.youtube.com/results?search_query=masala+chai+recipe" target="_blank">
+        <img src="gallery-5.jpg" alt="Tea" class="gallery-image">
+    </a>
+</li>
+<li class="gallery-item">
+    <a href="https://www.youtube.com/results?search_query=restaurant+food+recipe" target="_blank">
+        <img src="gallery-6.jpg" alt="Food" class="gallery-image">
+    </a>
+</li>
+</ul>
+                     </div>
+              </section>
+
+              <!-- Contact section-->
+               <section class="contact-section" id="contact">
+                     <h2 class="section-title">Contact Us</h2>
+                     <div class="section-content">
+                            <ul class="content-info-list">
+                                   <li class="contact-info">
+                                          <i class="fa-solid fa-location-crosshairs"></i>
+                                          <p>123 Campsite Avenue, Wilderness, CA 98765</p>
+                                   </li>
+                                   <li class="contact-info">
+                                          <i class="fa-regular fa-envelope"></i>
+                                          <p>info@coffeeshopwebsite.com</p>
+                                   </li>
+                                   <li class="contact-info">
+                                          <i class="fa-solid fa-phone"></i>
+                                          <p>(123) 456-78989</p>
+                                   </li>
+                                   <li class="contact-info">
+                                          <i class="fa-regular fa-clock"></i>
+                                          <p>Monday - Friday:9:00 Am - 5:00 PM</p>
+                                   </li>
+                                   <li class="contact-info">
+                                          <i class="fa-regular fa-clock"></i>
+                                          <p>Sunday: Closed</p>
+                                   </li>
+                                   <li class="contact-info">
+                                          <i class="fa-solid fa-globe"></i>
+                                          <p>www.codingnepalweb.com</p>
+                                   </li>
+                            </ul>
+                            <h2>validation form</h2>
+                            <form id="contact-form" class="contact-form" method="POST">
+    Your name<input type="text" id="name" placeholder="Your name" class="form-input" required>
+
+    Your email<input type="email" id="email" placeholder="Your email" class="form-input" required>
+
+    Your message<textarea id="message" placeholder="Your message" class="form-input" required></textarea>
+
+    Your table number<input type="number" id="table" placeholder="Your table number" required><br><br>
+
+    Your cafe or restaurant name<input type="text" id="cafe" placeholder="Your cafe or restaurant name" required><br><br>
+
+    <button type="submit" class="submit-button">Submit</button>
+</form>
+
+
+                     </div>
+               </section>
+
+               <!-- Footer section-->
+                <footer class="footer-section">
+                     <div class="section-content">
+                            <p class="copyright-text">@ 2026 cafe s' coffee and restaurant shop</p>
+
+                            <footer class="footer-section">
+    <div class="section-content footer-grid">
+
+        <!-- About -->
+        <div class="footer-column">
+            <h3>Cafe S' Coffee & Restaurant</h3>
+            <p>
+                Fresh coffee, delicious meals, desserts and a cozy
+                atmosphere for friends and family.
+            </p>
+        </div>
+
+        <!-- Quick Links -->
+        <div class="footer-column">
+            <h3>Quick Links</h3>
+            <ul>
+                <li><a href="#home">Home</a></li>
+                <li><a href="#menu">Menu</a></li>
+                <li><a href="#gallery">Gallery</a></li>
+                <li><a href="#contact">Contact</a></li>
+            </ul>
+        </div>
+
+        <!-- Opening Hours -->
+        <div class="footer-column">
+            <h3>Opening Hours</h3>
+            <p>Monday - Friday: 9 AM - 10 PM</p>
+            <p>Saturday: 9 AM - 11 PM</p>
+            <p>Sunday: 10 AM - 10 PM</p>
+        </div>
+
+        <!-- Contact -->
+        <div class="footer-column">
+            <h3>Contact Us</h3>
+            <p>📍 Nagpur, Maharashtra</p>
+            <p>📞 +91 XXXXX XXXXX</p>
+            <p>✉️ cafescoffee@gmail.com</p>
+        </div>
+
+    </div>
+    <div class="footer-column">
+    <h3 class="footer-heading">Follow Us</h3>
+
+    <div class="social-link-list">
+        <a href="https://www.facebook.com/" target="_blank" class="social-link">
+    <i class="fa-brands fa-facebook-f"></i>
+</a>
+
+    <a href="https://www.instagram.com/" class="social-link" target="_blank">
+        <i class="fa-brands fa-instagram"></i>
+    </a>
+
+    <a href="https://x.com/" class="social-link" target="_blank">
+    <i class="fa-brands fa-x-twitter"></i>
+</a>
+
+<a href="https://www.google.com/" class="social-link" target="_blank">
+    <i class="fa-brands fa-google"></i>
+</a>
+
+<a href="https://cafescoffee.com" class="social-link" target="_blank">
+    <i class="fa-brands fa-chrome"></i>
+</a>
+
+<a href="https://wa.me/918983120573" class="social-link" target="_blank">
+    <i class="fa-brands fa-whatsapp"></i>
+</a>
+
+<a href="https://www.youtube.com/" class="social-link" target="_blank">
+    <i class="fa-brands fa-youtube"></i>
+</a>
+    </div>
+    </div>
+</div>
+<p class="policy-text">
+       <a href="#" class="policy-link">Privacy policy</a>
+       <span class="separator">*</span>
+       <a href="#" class="policy-link">Refund policy</a>
+</p>
+                </footer>
+       </main>
+
+<!-- Sidebar -->
+<div class="sidebar active" id="sidebar">
+    <ul>
+        <li><a href="#">Home</a></li>
+        <li><a href="#about">About</a></li>
+        <li><a href="#menu">Menu</a></li>
+        <li><a href="#testimonials">Testimonials</a></li>
+        <li><a href="#gallery">Gallery</a></li>
+        <li><a href="#contact">Contact</a></li>
+    </ul>
+</div>
+
+<!-- Toggle Button -->
+<div class="toggle-btn" onclick="toggleSidebar()">
+    ❮❯
+</div>
+
+
+<!-- Main Content -->
+<div class="content" id="content">
+    <div class="hero-content">
+        <h1>Coffee Website</h1>
+
+        <h3>Created & Directed By</h3>
+        <p class="creator-name">Vignesh Nakashe and rohit vishwakarma</p>
+        <p class="directed-name"></p>
+        <marquee direction="up" scrollamount="2" height="250">
+        
+        <p class="description">
+    Experience the perfect blend of quality, taste, and tradition. Our café serves
+    freshly brewed coffee made from carefully selected beans, along with a variety
+    of delicious food and desserts. We are dedicated to creating memorable moments
+    for every guest through exceptional service and a cozy environment.
+</p>
+        <p class="description">
+    Coffee is more than just a beverage; it is a symbol of comfort, connection,
+    and inspiration. Across the world, millions of people begin their day with
+    a fresh cup of coffee that energizes both the mind and body. Our Coffee
+    Website is dedicated to celebrating this timeless drink by bringing together
+    coffee enthusiasts, delicious recipes, and premium-quality brews in one
+    place.
+
+    We believe that every cup tells a unique story, from the careful selection
+    of coffee beans to the final aromatic sip. Whether you are a passionate
+    coffee lover, a casual drinker, or someone exploring the world of coffee
+    for the first time, our website offers an inviting experience filled with
+    rich flavors, expert recommendations, and delightful discoveries.
+
+    Our mission is to create a welcoming space where people can learn about
+    coffee culture, explore different brewing methods, and enjoy the finest
+    coffee experiences. With a commitment to quality, tradition, and innovation,
+    we strive to make every visit memorable. Join us on this journey and
+    discover the warmth, passion, and joy that a perfect cup of coffee can bring.
+</p>
+<p class="description">
+            Coffee is not just a drink, it is an experience that connects people,
+            cultures, and emotions. At our Coffee Website, we celebrate the rich
+            tradition and modern innovation of coffee-making. From carefully
+            selected coffee beans to perfectly brewed cups, every step reflects
+            passion, quality, and dedication.
+        </p>
+
+        <p class="description">
+            Our café is designed for everyone — whether you are a student studying,
+            a professional taking a break, or a friend meeting after a long time.
+            We aim to provide a peaceful environment where every sip brings comfort
+            and happiness.
+        </p>
+
+        <p class="description">
+            We believe coffee is an art. Each cup tells a story of farmers,
+            roasting experts, and baristas who work together to create the perfect
+            flavor. Our mission is to deliver not just coffee, but unforgettable
+            moments of joy and relaxation.
+        </p>
+
+        <p class="description">
+            Explore our menu, discover new flavors, and become part of our coffee
+            community where every moment is warm, fresh, and full of aroma.
+        </p>
+            </marquee>
+            </div>
+    </div>
+
+<style>
+/* ------- Existing button (agar nahi hai toh add karo) ------- */
+#musicToggleBtn {
+  background-color: #FFD700;
+  color: #1a1a1a;
+  border: none;
+  padding: 13px 28px;
+  font-size: 15px;
+  font-weight: 700;
+  border-radius: 30px;
+  cursor: pointer;
+  letter-spacing: 0.5px;
+  box-shadow: 0 4px 15px rgba(255, 215, 0, 0.6);
+  animation: btnPulse 1.8s infinite;
+  position: fixed;
+  right: 24px;
+  bottom: 30px;
+  z-index: 999;
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  transition: transform 0.15s;
+}
+#musicToggleBtn:hover { transform: scale(1.07); }
+
+@keyframes btnPulse {
+  0%, 100% { box-shadow: 0 4px 15px rgba(255,215,0,0.4); }
+  50%       { box-shadow: 0 4px 30px rgba(255,215,0,0.95); }
+}
+
+/* ------- Music Player Popup ------- */
+#musicPlayer {
+  position: fixed;
+  right: 24px;
+  bottom: 90px;
+  width: 300px;
+  background: #2a1a0e;
+  border: 1px solid rgba(255,215,0,0.25);
+  border-radius: 18px;
+  padding: 20px;
+  z-index: 1000;
+  box-shadow: 0 8px 32px rgba(0,0,0,0.5);
+  display: none;
+  flex-direction: column;
+  gap: 14px;
+  font-family: 'Segoe UI', sans-serif;
+  animation: slideUp 0.25s ease;
+}
+#musicPlayer.open { display: flex; }
+
+@keyframes slideUp {
+  from { opacity: 0; transform: translateY(16px); }
+  to   { opacity: 1; transform: translateY(0); }
+}
+
+/* Track info */
+.mp-track-name {
+  font-size: 14px;
+  font-weight: 700;
+  color: #FFD700;
+  margin: 0;
+  white-space: nowrap;
+  overflow: hidden;
+  text-overflow: ellipsis;
+}
+.mp-track-sub {
+  font-size: 12px;
+  color: rgba(255,255,255,0.5);
+  margin: 3px 0 0;
+}
+
+/* Now playing dots */
+.mp-playing-indicator {
+  display: flex;
+  align-items: flex-end;
+  gap: 3px;
+  height: 16px;
+}
+.mp-playing-indicator span {
+  display: block;
+  width: 3px;
+  background: #FFD700;
+  border-radius: 2px;
+  animation: barBounce 0.8s ease-in-out infinite;
+}
+.mp-playing-indicator span:nth-child(1) { height: 6px;  animation-delay: 0s; }
+.mp-playing-indicator span:nth-child(2) { height: 12px; animation-delay: 0.15s; }
+.mp-playing-indicator span:nth-child(3) { height: 8px;  animation-delay: 0.3s; }
+.mp-playing-indicator span:nth-child(4) { height: 14px; animation-delay: 0.1s; }
+.mp-playing-indicator.paused span { animation-play-state: paused; }
+
+@keyframes barBounce {
+  0%,100% { transform: scaleY(0.4); }
+  50%      { transform: scaleY(1); }
+}
+
+.mp-info-row {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+}
+
+/* Controls */
+.mp-controls {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 10px;
+}
+.mp-btn {
+  background: rgba(255,255,255,0.08);
+  border: 1px solid rgba(255,215,0,0.2);
+  border-radius: 50%;
+  width: 36px;
+  height: 36px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  cursor: pointer;
+  color: #fff;
+  font-size: 16px;
+  transition: background 0.15s, transform 0.1s;
+}
+.mp-btn:hover { background: rgba(255,215,0,0.15); transform: scale(1.08); }
+
+.mp-play-btn {
+  width: 50px;
+  height: 50px;
+  background: #FFD700;
+  border: none;
+  border-radius: 50%;
+  font-size: 20px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  cursor: pointer;
+  color: #1a1a1a;
+  transition: transform 0.15s;
+}
+.mp-play-btn:hover { transform: scale(1.1); }
+
+/* Volume */
+.mp-volume-row {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+}
+.mp-volume-row label {
+  font-size: 12px;
+  color: rgba(255,255,255,0.45);
+  min-width: 18px;
+}
+.mp-vol-val {
+  font-size: 11px;
+  color: rgba(255,255,255,0.4);
+  min-width: 30px;
+  text-align: right;
+}
+.mp-volume-row input[type=range] {
+  flex: 1;
+  -webkit-appearance: none;
+  height: 4px;
+  border-radius: 2px;
+  background: rgba(255,255,255,0.15);
+  outline: none;
+  cursor: pointer;
+}
+.mp-volume-row input[type=range]::-webkit-slider-thumb {
+  -webkit-appearance: none;
+  width: 14px; height: 14px;
+  border-radius: 50%;
+  background: #FFD700;
+  cursor: pointer;
+}
+
+/* Track list */
+.mp-section-label {
+  font-size: 10px;
+  color: rgba(255,255,255,0.35);
+  letter-spacing: 1px;
+  text-transform: uppercase;
+  margin: 0;
+}
+.mp-track-list {
+  display: flex;
+  flex-direction: column;
+  gap: 2px;
+}
+.mp-track-item {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  padding: 7px 10px;
+  border-radius: 10px;
+  cursor: pointer;
+  font-size: 12px;
+  color: rgba(255,255,255,0.55);
+  transition: background 0.12s;
+  border: 1px solid transparent;
+}
+.mp-track-item:hover { background: rgba(255,215,0,0.08); }
+.mp-track-item.active {
+  background: rgba(255,215,0,0.12);
+  border-color: rgba(255,215,0,0.25);
+  color: #FFD700;
+}
+.mp-dot {
+  width: 6px; height: 6px;
+  border-radius: 50%;
+  background: rgba(255,255,255,0.2);
+  flex-shrink: 0;
+}
+.mp-track-item.active .mp-dot { background: #FFD700; }
+</style>
+
+
+<!-- ================================================
+  PART 2: HTML — apne <body> ke andar paste karo
+  (</body> se thoda pehle best hai)
+================================================ -->
+
+<!-- Play Music Button (agar tumhare paas already hai toh replace karo) -->
+<button id="musicToggleBtn" onclick="toggleMusicPlayer()">
+  🎵 Play Music
+</button>
+
+<!-- Music Player Popup -->
+<div id="musicPlayer">
+  <!-- Track Info + Indicator -->
+  <div class="mp-info-row">
+    <div>
+      <p class="mp-track-name" id="mpTrackName">Coffee Shop Morning</p>
+      <p class="mp-track-sub" id="mpTrackSub">Cozy Jazz Vibes</p>
+    </div>
+    <div class="mp-playing-indicator paused" id="mpIndicator">
+      <span></span><span></span><span></span><span></span>
+    </div>
+  </div>
+
+  <!-- Controls -->
+  <div class="mp-controls">
+    <button class="mp-btn" onclick="mpPrev()" title="Previous">&#9664;&#9664;</button>
+    <button class="mp-play-btn" id="mpPlayBtn" onclick="mpTogglePlay()" title="Play/Pause">
+      &#9654;
+    </button>
+    <button class="mp-btn" onclick="mpNext()" title="Next">&#9654;&#9654;</button>
+  </div>
+
+  <!-- Volume -->
+  <div class="mp-volume-row">
+    <label>🔊</label>
+    <input type="range" min="0" max="100" value="60" step="1"
+           id="mpVolSlider" oninput="mpSetVolume(this.value)">
+    <span class="mp-vol-val" id="mpVolVal">60%</span>
+  </div>
+
+  <!-- Playlist -->
+  <div>
+    <p class="mp-section-label">Playlist</p>
+    <div class="mp-track-list" id="mpTrackList"></div>
+  </div>
+</div>
+
+<!-- Hidden audio element -->
+<audio id="mpAudio" preload="none"></audio>
+
+
+<!-- ================================================
+  PART 3: JAVASCRIPT — </body> se bilkul pehle paste karo
+================================================ -->
+<script>
+  // ── Coffee shop tracks (free-to-use audio from Pixabay) ──
+  const mpTracks = [
+    {
+      name: "Coffee Shop Morning",
+      sub:  "Cozy Jazz Vibes",
+      url:  "https://cdn.pixabay.com/download/audio/2022/10/25/audio_cf90c66f36.mp3"
+    },
+    {
+      name: "Rainy Café",
+      sub:  "Lo-fi Chill Beats",
+      url:  "https://cdn.pixabay.com/download/audio/2022/11/22/audio_febc508520.mp3"
+    },
+    {
+      name: "Espresso Hours",
+      sub:  "Smooth Bossa Nova",
+      url:  "https://cdn.pixabay.com/download/audio/2023/01/04/audio_d2e0cc25d3.mp3"
+    },
+    {
+      name: "Latte Afternoons",
+      sub:  "Mellow Acoustic",
+      url:  "https://cdn.pixabay.com/download/audio/2022/08/04/audio_2dde668d05.mp3"
+    },
+    {
+      name: "Midnight Brew",
+      sub:  "Jazz & Piano",
+      url:  "https://cdn.pixabay.com/download/audio/2022/11/19/audio_04d82e2c8d.mp3"
+    }
+  ];
+
+  let mpCurrentIdx = 0;
+  let mpIsPlaying  = false;
+  let mpPlayerOpen = false;
+
+  const mpAudio      = document.getElementById('mpAudio');
+  const mpPlayBtn    = document.getElementById('mpPlayBtn');
+  const mpIndicator  = document.getElementById('mpIndicator');
+  const mpTrackName  = document.getElementById('mpTrackName');
+  const mpTrackSub   = document.getElementById('mpTrackSub');
+  const mpVolVal     = document.getElementById('mpVolVal');
+  const mpPlayer     = document.getElementById('musicPlayer');
+  const mpToggleBtn  = document.getElementById('musicToggleBtn');
+
+  mpAudio.volume = 0.6;
+
+  // Open / close the popup
+  function toggleMusicPlayer() {
+    mpPlayerOpen = !mpPlayerOpen;
+    if (mpPlayerOpen) {
+      mpPlayer.classList.add('open');
+      mpToggleBtn.innerHTML = '✖ Close Player';
+      mpRenderList();
+    } else {
+      mpPlayer.classList.remove('open');
+      mpToggleBtn.innerHTML = '🎵 Play Music';
+    }
+  }
+
+  // Play / Pause
+  function mpTogglePlay() {
+    if (mpIsPlaying) {
+      mpAudio.pause();
+      mpIsPlaying = false;
+    } else {
+      if (!mpAudio.src || mpAudio.src === window.location.href) {
+        mpLoadTrack(mpCurrentIdx, false);
+      }
+      mpAudio.play().catch(() => {});
+      mpIsPlaying = true;
+    }
+    mpUpdateUI();
+  }
+
+  // Load a track
+  function mpLoadTrack(idx, autoplay) {
+    mpCurrentIdx = idx;
+    const t = mpTracks[idx];
+    mpAudio.src = t.url;
+    mpTrackName.textContent = t.name;
+    mpTrackSub.textContent  = t.sub;
+    mpRenderList();
+    if (autoplay) {
+      mpAudio.play().catch(() => {});
+      mpIsPlaying = true;
+      mpUpdateUI();
+    }
+  }
+
+  // Prev / Next
+  function mpPrev() {
+    mpLoadTrack((mpCurrentIdx - 1 + mpTracks.length) % mpTracks.length, mpIsPlaying);
+  }
+  function mpNext() {
+    mpLoadTrack((mpCurrentIdx + 1) % mpTracks.length, mpIsPlaying);
+  }
+
+  // Volume
+  function mpSetVolume(v) {
+    mpAudio.volume = v / 100;
+    mpVolVal.textContent = v + '%';
+  }
+
+  // Update play button + indicator
+  function mpUpdateUI() {
+    mpPlayBtn.innerHTML    = mpIsPlaying ? '&#9646;&#9646;' : '&#9654;';
+    mpIndicator.classList.toggle('paused', !mpIsPlaying);
+  }
+
+  // Auto next when track ends
+  mpAudio.addEventListener('ended', mpNext);
+
+  // Render playlist
+  function mpRenderList() {
+    const list = document.getElementById('mpTrackList');
+    list.innerHTML = '';
+    mpTracks.forEach((t, i) => {
+      const div = document.createElement('div');
+      div.className = 'mp-track-item' + (i === mpCurrentIdx ? ' active' : '');
+      div.innerHTML = `<span class="mp-dot"></span><span>${t.name}</span>`;
+      div.onclick = () => mpLoadTrack(i, true);
+      list.appendChild(div);
+    });
+  }
+</script>
+<script src="script.js"></script>
+
+<script>
+emailjs.init("cfT2ASpPDe3XDySvu");
+
+document.getElementById("contact-form").addEventListener("submit", function(e) {
+    e.preventDefault();
+
+    emailjs.send(
+        "service_9m7215t",
+        "template_tod6n8j",
+        {
+            name: document.getElementById("name").value,
+            email: document.getElementById("email").value,
+            message: document.getElementById("message").value,
+            table: document.getElementById("table").value,
+            cafe: document.getElementById("cafe").value
+        }
+    )
+    .then(function() {
+        alert("Form Submitted Successfully!");
+        document.getElementById("contact-form").reset();
+    })
+    .catch(function(error) {
+        console.error("ERROR:", error);
+        alert("Submission Failed!");
+    });
+});
+</script>
+
+
+
+</body>
+</html>
